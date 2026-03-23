@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-AURJ800611MSLGVL07
+AURJ800611MSLGVL07
